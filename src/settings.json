@@ -1,0 +1,22 @@
+{
+    "trading_mode": "dry",
+    "refresh_rate": 30,
+    "send_infomail": false,
+    "send_telegram_msg": false,
+    "allowed_pairs": [
+        "BTC/USDT",
+        "ETH/USDT",
+        "SOL/USDT"
+    ],
+    "start_counter": 0,
+    "total_runtime": 0,
+    "telegram_update_id": 0,
+    "market_data": {
+        "total_cap": {
+            "2026-02-27_15:24:39": 2358976011270.9546
+        },
+        "total_volume": {
+            "2026-02-27_15:24:39": 117220973419.88055
+        }
+    }
+}
