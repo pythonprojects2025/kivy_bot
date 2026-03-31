@@ -20,8 +20,8 @@ and other commands from your portable device, using a Telegram-bot.
 Export an evaluation of the trade-history to a csv-file if needed.
 
 <p>
-  <img src="./assets/manualbuy_1.gif" width="45%" style="max-width: 640px; height: auto; margin-right: 20px;" />
-  <img src="./assets/manualbuy_2.gif" width="45%" style="max-width: 640px; height: auto;" />
+  <img src="./assets/manualbuy_1.gif" width="55%" style="max-width: 640px; height: auto; margin-right: 20px;" />
+  <img src="./assets/manualbuy_2.gif" width="55%" style="max-width: 640px; height: auto;" />
 </p>
 
 
@@ -36,8 +36,8 @@ Export an evaluation of the trade-history to a csv-file if needed.
   - Export an evaluation of the trade-history to a csv-file if needed.
 
 <p>
-  <img src="./assets/limitorder.gif" width="45%" style="max-width: 640px; height: auto; margin-right: 20px;" />
-  <img src="./assets/manualsell.gif" width="45%" style="max-width: 640px; height: auto;" />
+  <img src="./assets/limitorder.gif" width="55%" style="max-width: 640px; height: auto; margin-right: 20px;" />
+  <img src="./assets/manualsell.gif" width="55%" style="max-width: 640px; height: auto;" />
 </p>
 
 ## What I Learned
@@ -53,13 +53,13 @@ Export an evaluation of the trade-history to a csv-file if needed.
 - Sending commands with Telegram from a portable device to control the bot.
 
 <p>
-<img src="./assets/tradeview.gif" width="41%" style="max-width: 640px; height: auto; margin-right: 40px;" />
-  <img src="./assets/dcainit.gif" width="45%" style="max-width: 640px; height: auto;" />
+<img src="./assets/tradeview.gif" width="51%" style="max-width: 640px; height: auto; margin-right: 40px;" />
+  <img src="./assets/dcainit.gif" width="55%" style="max-width: 640px; height: auto;" />
 </p>
 
 <p>
-  <img src="./assets/sell.gif" width="20%" style="max-width: 640px; height: auto; margin-right: 40px;" />
-  <img src="./assets/app_sell.gif" width="50%" style="max-width: 640px; height: auto;" />
+  <img src="./assets/sell.gif" width="22%" style="max-width: 640px; height: auto; margin-right: 40px;" />
+  <img src="./assets/app_sell.gif" width="55%" style="max-width: 640px; height: auto;" />
 </p>
 
 ## How to Run
